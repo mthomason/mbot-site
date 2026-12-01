@@ -1,0 +1,16 @@
+title: "mbot 💬🤖"
+description: "mbot is a powerful and flexible template for developers to build, customize, and deploy their own AI-powered chatbots with SvelteKit and FastAPI."
+baseurl: "/mbot-site"
+url: "https://mthomason.github.io"
+twitter_username: MichaelThomason
+github_username: mthomason
+
+theme: minima
+plugins:
+  - jekyll-feed
+
+header_pages: []
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
