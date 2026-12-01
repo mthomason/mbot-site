@@ -2,6 +2,11 @@ title: "mbot 💬🤖"
 description: "mbot is a powerful and flexible template for developers to build, customize, and deploy their own AI-powered chatbots with SvelteKit and FastAPI."
 baseurl: ""
 url: "https://mbot.everydayapps.com"
+# Google Analytics 4 measurement ID. The tag is emitted by _includes/head.html
+# (via _includes/head-custom.html) with Consent Mode v2 defaults: storage is
+# denied only in the EEA, the UK, and Switzerland (matched by Google on IP),
+# and the banner that asks is shown to those timezones (see consent.js).
+google_analytics_ga4: G-5GXRMHKLR5
 twitter_username: MichaelThomason
 github_username: mthomason
 
