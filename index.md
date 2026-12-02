@@ -4,28 +4,45 @@ layout: landing
 
 # mbot: A Starter Project for AI Chatbots
 
-mbot is an open-source starter project for developers looking to build and deploy AI-powered chatbot applications. It provides a modern, production-ready foundation with a `SvelteKit` frontend and a `FastAPI` backend, allowing you to focus on building your core application logic instead of writing boilerplate code.
+mbot is an open-source starter project for developers building AI-powered
+chatbot applications. It pairs a `SvelteKit` frontend with a `FastAPI` backend
+and works with any OpenAI-compatible Chat Completions provider — OpenAI,
+DeepSeek, Google Gemini, and many other services. Switching providers means
+changing the base URL, API key, and model name, not the application code.
 
-This project is designed for developers who want a fast, efficient, and scalable starting point for their next AI venture.
+**What's included:**
 
-**Core Technologies:**
-
-*   **`SvelteKit`**: A modern, fast, and component-based UI.
-*   **`FastAPI`**: A high-performance Python backend for your chatbot's logic.
-*   **Firebase Authentication**: Secure and easy-to-manage user authentication.
-*   **Ready to Customize**: Easily extendable and adaptable to your specific needs.
+*   **`SvelteKit` frontend**: A modern, fast, and component-based UI.
+*   **`FastAPI` backend**: Streaming chat responses with per-user saved history.
+*   **Provider-flexible**: Any OpenAI-compatible Chat Completions API works.
+*   **Firebase Authentication**: Secure Google sign-in for every user.
+*   **Saved chat history**: Resume, replay, or delete conversations stored in SQLite.
+*   **Opt-in agent example**: Tool calling with the OpenAI Agents SDK.
+*   **First-run setup**: An in-app `/setup` page checks your environment and links
+    to the Firebase and provider steps.
 
 **Get Started**
 
-Ready to build your own chatbot? Head over to our [GitHub repository](https://github.com/mthomason/mbot) to clone the project, explore the code, and get started with the setup instructions.
+1.  Clone the [GitHub repository](https://github.com/mthomason/mbot).
+2.  Paste the [Quick Start prompt](https://mbot-docs.everydayapps.com/#quick-start)
+    into a coding agent, or follow the
+    [setup documentation](https://mbot-docs.everydayapps.com/#getting-started).
+3.  Open `http://localhost:5173/setup` to finish your provider and Firebase
+    credentials.
 
 **Documentation**
 
-Setup instructions, configuration, and usage are in the [documentation](https://mbot-docs.everydayapps.com).
+Setup, configuration, and usage live in the
+[documentation](https://mbot-docs.everydayapps.com), including
+[provider compatibility](https://mbot-docs.everydayapps.com/#provider-compatibility),
+[environment variables](https://mbot-docs.everydayapps.com/#environment-variables),
+[chat history](https://mbot-docs.everydayapps.com/#chat-history), and the
+[agent example](https://mbot-docs.everydayapps.com/#agent-example).
 
 **License**
 
-mbot is released under the **MIT License**, giving you the freedom to use, modify, and distribute it in your own projects.
+mbot is released under the **MIT License**, giving you the freedom to use,
+modify, and distribute it in your own projects.
 
 **See it in Action**
 

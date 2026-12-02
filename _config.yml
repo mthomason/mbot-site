@@ -1,5 +1,5 @@
 title: "mbot 💬🤖"
-description: "mbot is a powerful and flexible template for developers to build, customize, and deploy their own AI-powered chatbots with SvelteKit and FastAPI."
+description: "mbot is a SvelteKit + FastAPI starter for AI chatbots with Firebase auth, saved chat history, tool calling, and any OpenAI-compatible provider."
 baseurl: ""
 url: "https://mbot.everydayapps.com"
 # Google Analytics 4 measurement ID. The tag is emitted by _includes/head.html
